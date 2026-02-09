@@ -1,0 +1,666 @@
+{% extends 'base.html' %}
+
+{% block title %}Dr. Sarah Mitchell - Family Medicine | Book Your Appointment{% endblock %}
+
+{% block content %}
+<!-- Navigation -->
+<nav class="fixed w-full bg-white/95 backdrop-blur-sm shadow-sm z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-16">
+            <div class="flex items-center">
+                <i class="fas fa-heartbeat text-teal-600 text-2xl mr-2"></i>
+                <span class="font-bold text-xl text-gray-800">Dr. Sarah Mitchell</span>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#about" class="text-gray-600 hover:text-teal-600 transition">About</a>
+                <a href="#services" class="text-gray-600 hover:text-teal-600 transition">Services</a>
+                <a href="#testimonials" class="text-gray-600 hover:text-teal-600 transition">Testimonials</a>
+                <a href="#appointment" class="bg-teal-600 text-white px-6 py-2 rounded-full hover:bg-teal-700 transition">Book Now</a>
+            </div>
+            <button class="md:hidden text-gray-600" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
+        </div>
+    </div>
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+        <div class="px-4 py-3 space-y-2">
+            <a href="#about" class="block py-2 text-gray-600">About</a>
+            <a href="#services" class="block py-2 text-gray-600">Services</a>
+            <a href="#testimonials" class="block py-2 text-gray-600">Testimonials</a>
+            <a href="#appointment" class="block py-2 text-teal-600 font-semibold">Book Appointment</a>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="gradient-bg pt-24 pb-16 lg:pt-32 lg:pb-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <div class="inline-flex items-center bg-white/80 backdrop-blur-sm px-4 py-2 rounded-full text-teal-700 text-sm font-medium mb-6">
+                    <i class="fas fa-check-circle mr-2"></i>
+                    Accepting New Patients
+                </div>
+                <h1 class="text-4xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6">
+                    Your Health, <br>
+                    <span class="text-teal-600">Our Priority</span>
+                </h1>
+                <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                    Dr. Sarah Mitchell provides compassionate, comprehensive family medicine 
+                    with a focus on preventive care and patient wellness. Experience healthcare 
+                    that puts you first.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#appointment" class="btn-pulse bg-teal-600 text-white px-8 py-4 rounded-full font-semibold hover:bg-teal-700 transition shadow-lg">
+                        Book Appointment
+                    </a>
+                    <a href="#services" class="bg-white text-teal-600 px-8 py-4 rounded-full font-semibold hover:bg-gray-50 transition shadow-md border border-teal-200">
+                        Our Services
+                    </a>
+                </div>
+                <div class="flex items-center mt-8 space-x-6">
+                    <div class="flex items-center">
+                        <div class="flex -space-x-2">
+                            <div class="w-10 h-10 rounded-full bg-teal-100 flex items-center justify-center text-teal-600 font-bold text-sm">JD</div>
+                            <div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 font-bold text-sm">MK</div>
+                            <div class="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-green-600 font-bold text-sm">SL</div>
+                        </div>
+                        <span class="ml-3 text-sm text-gray-600">500+ Happy Patients</span>
+                    </div>
+                    <div class="flex items-center text-yellow-500">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span class="ml-2 text-gray-600 text-sm">4.9 Rating</span>
+                    </div>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="absolute inset-0 bg-gradient-to-r from-teal-400 to-blue-500 rounded-3xl transform rotate-3 opacity-20"></div>
+                <div class="relative bg-white rounded-3xl shadow-2xl overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600&h=700&fit=crop" 
+                         alt="Dr. Sarah Mitchell" 
+                         class="w-full h-auto object-cover">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-6">
+                        <p class="text-white font-semibold">Dr. Sarah Mitchell, MD</p>
+                        <p class="text-white/80 text-sm">Board Certified Family Medicine</p>
+                    </div>
+                </div>
+                <!-- Floating Badge -->
+                <div class="absolute -bottom-4 -left-4 bg-white rounded-xl shadow-lg p-4 flex items-center">
+                    <div class="w-12 h-12 bg-teal-100 rounded-full flex items-center justify-center mr-3">
+                        <i class="fas fa-award text-teal-600 text-xl"></i>
+                    </div>
+                    <div>
+                        <p class="font-bold text-gray-800">15+ Years</p>
+                        <p class="text-sm text-gray-500">Experience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="py-12 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div class="text-center">
+                <p class="text-4xl font-bold text-teal-600">15+</p>
+                <p class="text-gray-600 mt-1">Years Experience</p>
+            </div>
+            <div class="text-center">
+                <p class="text-4xl font-bold text-teal-600">5000+</p>
+                <p class="text-gray-600 mt-1">Patients Treated</p>
+            </div>
+            <div class="text-center">
+                <p class="text-4xl font-bold text-teal-600">4.9</p>
+                <p class="text-gray-600 mt-1">Patient Rating</p>
+            </div>
+            <div class="text-center">
+                <p class="text-4xl font-bold text-teal-600">24h</p>
+                <p class="text-gray-600 mt-1">Response Time</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div class="order-2 lg:order-1">
+                <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&h=500&fit=crop" 
+                     alt="Medical Office" 
+                     class="rounded-2xl shadow-xl">
+            </div>
+            <div class="order-1 lg:order-2">
+                <span class="text-teal-600 font-semibold text-sm uppercase tracking-wider">About Dr. Mitchell</span>
+                <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mt-3 mb-6">
+                    Dedicated to Your <span class="text-teal-600">Wellbeing</span>
+                </h2>
+                <p class="text-gray-600 mb-6 leading-relaxed">
+                    Dr. Sarah Mitchell is a board-certified family medicine physician with over 15 years of 
+                    experience providing comprehensive healthcare to patients of all ages. She completed her 
+                    medical degree at Johns Hopkins University and her residency at Mayo Clinic.
+                </p>
+                <p class="text-gray-600 mb-8 leading-relaxed">
+                    Her approach combines evidence-based medicine with personalized care, ensuring each 
+                    patient receives treatment tailored to their unique needs and lifestyle.
+                </p>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="flex items-start">
+                        <div class="w-10 h-10 bg-teal-100 rounded-lg flex items-center justify-center mr-3 flex-shrink-0">
+                            <i class="fas fa-graduation-cap text-teal-600"></i>
+                        </div>
+                        <div>
+                            <p class="font-semibold text-gray-800">Education</p>
+                            <p class="text-sm text-gray-500">Johns Hopkins MD</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="w-10 h-10 bg-teal-100 rounded-lg flex items-center justify-center mr-3 flex-shrink-0">
+                            <i class="fas fa-certificate text-teal-600"></i>
+                        </div>
+                        <div>
+                            <p class="font-semibold text-gray-800">Board Certified</p>
+                            <p class="text-sm text-gray-500">Family Medicine</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="w-10 h-10 bg-teal-100 rounded-lg flex items-center justify-center mr-3 flex-shrink-0">
+                            <i class="fas fa-hospital text-teal-600"></i>
+                        </div>
+                        <div>
+                            <p class="font-semibold text-gray-800">Residency</p>
+                            <p class="text-sm text-gray-500">Mayo Clinic</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="w-10 h-10 bg-teal-100 rounded-lg flex items-center justify-center mr-3 flex-shrink-0">
+                            <i class="fas fa-users text-teal-600"></i>
+                        </div>
+                        <div>
+                            <p class="font-semibold text-gray-800">Member</p>
+                            <p class="text-sm text-gray-500">AAFP</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <span class="text-teal-600 font-semibold text-sm uppercase tracking-wider">Our Services</span>
+            <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mt-3">
+                Comprehensive <span class="text-teal-600">Healthcare</span> Services
+            </h2>
+            <p class="text-gray-600 mt-4 max-w-2xl mx-auto">
+                We offer a wide range of medical services to meet the healthcare needs of your entire family.
+            </p>
+        </div>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Service Card 1 -->
+            <div class="service-card bg-gray-50 rounded-2xl p-8">
+                <div class="w-14 h-14 bg-teal-100 rounded-xl flex items-center justify-center mb-6">
+                    <i class="fas fa-stethoscope text-teal-600 text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">General Checkups</h3>
+                <p class="text-gray-600">
+                    Comprehensive annual physicals and wellness exams to monitor your health and catch potential issues early.
+                </p>
+            </div>
+            
+            <!-- Service Card 2 -->
+            <div class="service-card bg-gray-50 rounded-2xl p-8">
+                <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-6">
+                    <i class="fas fa-syringe text-blue-600 text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">Vaccinations</h3>
+                <p class="text-gray-600">
+                    Full range of immunizations for children and adults, including flu shots, travel vaccines, and boosters.
+                </p>
+            </div>
+            
+            <!-- Service Card 3 -->
+            <div class="service-card bg-gray-50 rounded-2xl p-8">
+                <div class="w-14 h-14 bg-green-100 rounded-xl flex items-center justify-center mb-6">
+                    <i class="fas fa-heartbeat text-green-600 text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">Chronic Care</h3>
+                <p class="text-gray-600">
+                    Ongoing management of chronic conditions like diabetes, hypertension, asthma, and heart disease.
+                </p>
+            </div>
+            
+            <!-- Service Card 4 -->
+            <div class="service-card bg-gray-50 rounded-2xl p-8">
+                <div class="w-14 h-14 bg-purple-100 rounded-xl flex items-center justify-center mb-6">
+                    <i class="fas fa-baby text-purple-600 text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">Pediatric Care</h3>
+                <p class="text-gray-600">
+                    Specialized healthcare for infants, children, and adolescents, including well-child visits and developmental screenings.
+                </p>
+            </div>
+            
+            <!-- Service Card 5 -->
+            <div class="service-card bg-gray-50 rounded-2xl p-8">
+                <div class="w-14 h-14 bg-orange-100 rounded-xl flex items-center justify-center mb-6">
+                    <i class="fas fa-female text-orange-600 text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">Women's Health</h3>
+                <p class="text-gray-600">
+                    Comprehensive women's health services including Pap smears, breast exams, and family planning.
+                </p>
+            </div>
+            
+            <!-- Service Card 6 -->
+            <div class="service-card bg-gray-50 rounded-2xl p-8">
+                <div class="w-14 h-14 bg-red-100 rounded-xl flex items-center justify-center mb-6">
+                    <i class="fas fa-ambulance text-red-600 text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">Urgent Care</h3>
+                <p class="text-gray-600">
+                    Same-day appointments for acute illnesses, minor injuries, and urgent medical concerns.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section id="testimonials" class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <span class="text-teal-600 font-semibold text-sm uppercase tracking-wider">Testimonials</span>
+            <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mt-3">
+                What Our <span class="text-teal-600">Patients</span> Say
+            </h2>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Testimonial 1 -->
+            <div class="bg-white rounded-2xl p-8 shadow-lg">
+                <div class="flex text-yellow-400 mb-4">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="text-gray-600 mb-6 italic">
+                    "Dr. Mitchell is incredibly thorough and caring. She takes the time to listen to all my concerns and never makes me feel rushed."
+                </p>
+                <div class="flex items-center">
+                    <div class="w-12 h-12 bg-teal-100 rounded-full flex items-center justify-center text-teal-600 font-bold mr-4">
+                        JD
+                    </div>
+                    <div>
+                        <p class="font-semibold text-gray-900">Jennifer Davis</p>
+                        <p class="text-sm text-gray-500">Patient since 2019</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Testimonial 2 -->
+            <div class="bg-white rounded-2xl p-8 shadow-lg">
+                <div class="flex text-yellow-400 mb-4">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="text-gray-600 mb-6 italic">
+                    "The online booking system is so convenient! I love being able to see available times and book instantly."
+                </p>
+                <div class="flex items-center">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 font-bold mr-4">
+                        MK
+                    </div>
+                    <div>
+                        <p class="font-semibold text-gray-900">Michael Kim</p>
+                        <p class="text-sm text-gray-500">Patient since 2020</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Testimonial 3 -->
+            <div class="bg-white rounded-2xl p-8 shadow-lg">
+                <div class="flex text-yellow-400 mb-4">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="text-gray-600 mb-6 italic">
+                    "Dr. Mitchell helped me manage my diabetes better than ever. Her personalized approach made all the difference."
+                </p>
+                <div class="flex items-center">
+                    <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center text-green-600 font-bold mr-4">
+                        SL
+                    </div>
+                    <div>
+                        <p class="font-semibold text-gray-900">Sarah Lee</p>
+                        <p class="text-sm text-gray-500">Patient since 2018</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Appointment Booking Section -->
+<section id="appointment" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+            <span class="text-teal-600 font-semibold text-sm uppercase tracking-wider">Book Online</span>
+            <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mt-3">
+                Schedule Your <span class="text-teal-600">Appointment</span>
+            </h2>
+            <p class="text-gray-600 mt-4 max-w-2xl mx-auto">
+                Choose your preferred date and time. We'll confirm your appointment within 24 hours.
+            </p>
+        </div>
+        
+        <div class="max-w-4xl mx-auto">
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-gray-100">
+                <!-- Progress Steps -->
+                <div class="bg-gray-50 px-8 py-6 border-b border-gray-100">
+                    <div class="flex items-center justify-center">
+                        <div class="flex items-center">
+                            <div id="step-1-indicator" class="w-10 h-10 rounded-full bg-teal-600 text-white flex items-center justify-center font-semibold">1</div>
+                            <span class="ml-3 font-medium text-teal-600">Select Date</span>
+                        </div>
+                        <div class="w-16 h-0.5 bg-gray-300 mx-4"></div>
+                        <div class="flex items-center">
+                            <div id="step-2-indicator" class="w-10 h-10 rounded-full bg-gray-300 text-gray-600 flex items-center justify-center font-semibold">2</div>
+                            <span class="ml-3 font-medium text-gray-500">Choose Time</span>
+                        </div>
+                        <div class="w-16 h-0.5 bg-gray-300 mx-4"></div>
+                        <div class="flex items-center">
+                            <div id="step-3-indicator" class="w-10 h-10 rounded-full bg-gray-300 text-gray-600 flex items-center justify-center font-semibold">3</div>
+                            <span class="ml-3 font-medium text-gray-500">Your Details</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Booking Form Container -->
+                <div class="p-8">
+                    <!-- Step 1: Doctor & Date Selection -->
+                    <div id="booking-step-1">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-6">Select Doctor & Date</h3>
+                        
+                        <!-- Doctor Selection -->
+                        <div class="mb-6">
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Choose Doctor</label>
+                            <select id="doctor-select" 
+                                    name="doctor"
+                                    class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-teal-500 focus:border-transparent transition-all"
+                                    hx-get="/available-dates/"
+                                    hx-target="#calendar-container"
+                                    hx-trigger="change, load"
+                                    hx-indicator="#calendar-loading">
+                                {% for doctor in doctors %}
+                                <option value="{{ doctor.id }}">Dr. {{ doctor.name }} - {{ doctor.specialty }}</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+                        
+                        <!-- Calendar Loading Indicator -->
+                        <div id="calendar-loading" class="htmx-indicator text-center py-8">
+                            <div class="inline-flex items-center">
+                                <svg class="animate-spin -ml-1 mr-3 h-5 w-5 text-teal-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                                </svg>
+                                <span class="text-gray-600">Loading available dates...</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Calendar Container -->
+                        <div id="calendar-container">
+                            <!-- Calendar will be loaded here via HTMX -->
+                        </div>
+                    </div>
+                    
+                    <!-- Step 2: Time Selection -->
+                    <div id="booking-step-2" class="hidden">
+                        <div class="flex items-center mb-6">
+                            <button onclick="goToStep(1)" class="mr-4 text-teal-600 hover:text-teal-700">
+                                <i class="fas fa-arrow-left"></i> Back
+                            </button>
+                            <h3 class="text-xl font-semibold text-gray-900">Select Time Slot</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">Selected date: <span id="selected-date-display" class="font-semibold text-teal-600"></span></p>
+                        
+                        <div id="time-slots-container" hx-indicator="#time-loading">
+                            <!-- Time slots will be loaded here -->
+                        </div>
+                        
+                        <div id="time-loading" class="htmx-indicator text-center py-8">
+                            <div class="inline-flex items-center">
+                                <svg class="animate-spin -ml-1 mr-3 h-5 w-5 text-teal-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                                </svg>
+                                <span class="text-gray-600">Loading available times...</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 3: Patient Details -->
+                    <div id="booking-step-3" class="hidden">
+                        <div class="flex items-center mb-6">
+                            <button onclick="goToStep(2)" class="mr-4 text-teal-600 hover:text-teal-700">
+                                <i class="fas fa-arrow-left"></i> Back
+                            </button>
+                            <h3 class="text-xl font-semibold text-gray-900">Your Information</h3>
+                        </div>
+                        
+                        <div class="bg-teal-50 rounded-lg p-4 mb-6">
+                            <p class="text-sm text-teal-800">
+                                <i class="fas fa-calendar-check mr-2"></i>
+                                Appointment: <span id="appointment-summary" class="font-semibold"></span>
+                            </p>
+                        </div>
+                        
+                        <form id="appointment-form" 
+                              hx-post="/book-appointment/"
+                              hx-target="#booking-result"
+                              hx-swap="innerHTML">
+                            {% csrf_token %}
+                            <input type="hidden" name="doctor" id="form-doctor">
+                            <input type="hidden" name="date" id="form-date">
+                            <input type="hidden" name="time_slot_id" id="form-time-slot">
+                            
+                            <div class="space-y-4">
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-1">Full Name</label>
+                                    {{ form.patient_name }}
+                                </div>
+                                <div class="grid md:grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                                        {{ form.patient_email }}
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 mb-1">Phone</label>
+                                        {{ form.patient_phone }}
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-1">Notes (Optional)</label>
+                                    {{ form.patient_notes }}
+                                </div>
+                            </div>
+                            
+                            <button type="submit" 
+                                    class="w-full mt-6 bg-teal-600 text-white py-4 rounded-lg font-semibold hover:bg-teal-700 transition shadow-lg">
+                                Confirm Appointment
+                            </button>
+                        </form>
+                        
+                        <div id="booking-result"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section class="py-20 bg-teal-600">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-3xl lg:text-4xl font-bold text-white mb-6">
+                    Need Immediate Assistance?
+                </h2>
+                <p class="text-teal-100 text-lg mb-8">
+                    Our team is here to help. Call us directly for urgent medical concerns or questions about our services.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="tel:+15551234567" class="bg-white text-teal-600 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition flex items-center">
+                        <i class="fas fa-phone mr-2"></i>
+                        (555) 123-4567
+                    </a>
+                </div>
+            </div>
+            <div class="grid grid-cols-2 gap-6">
+                <div class="bg-teal-700 rounded-2xl p-6 text-center">
+                    <i class="fas fa-clock text-4xl text-teal-300 mb-3"></i>
+                    <p class="text-white font-semibold">Mon - Fri</p>
+                    <p class="text-teal-200">9:00 AM - 5:00 PM</p>
+                </div>
+                <div class="bg-teal-700 rounded-2xl p-6 text-center">
+                    <i class="fas fa-map-marker-alt text-4xl text-teal-300 mb-3"></i>
+                    <p class="text-white font-semibold">Location</p>
+                    <p class="text-teal-200">123 Medical Center Dr</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
+
+{% block extra_js %}
+<script>
+    let selectedDate = null;
+    let selectedTimeSlot = null;
+    let selectedDoctor = null;
+
+    // Initialize with first doctor
+    document.addEventListener('DOMContentLoaded', function() {
+        selectedDoctor = document.getElementById('doctor-select').value;
+    });
+
+    // Handle doctor selection change
+    document.getElementById('doctor-select').addEventListener('change', function() {
+        selectedDoctor = this.value;
+    });
+
+    function selectDate(date) {
+        selectedDate = date;
+        
+        // Update visual selection
+        document.querySelectorAll('.calendar-day').forEach(day => {
+            day.classList.remove('selected');
+        });
+        event.target.closest('.calendar-day').classList.add('selected');
+        
+        // Load time slots
+        const url = `/available-times/?doctor=${selectedDoctor}&date=${date}`;
+        htmx.ajax('GET', url, {
+            target: '#time-slots-container',
+            swap: 'innerHTML'
+        });
+        
+        // Go to step 2
+        setTimeout(() => goToStep(2), 300);
+        
+        // Update display
+        const dateObj = new Date(date);
+        document.getElementById('selected-date-display').textContent = dateObj.toLocaleDateString('en-US', { 
+            weekday: 'long', 
+            year: 'numeric', 
+            month: 'long', 
+            day: 'numeric' 
+        });
+    }
+
+    function selectTimeSlot(timeSlotId, timeDisplay) {
+        selectedTimeSlot = timeSlotId;
+        
+        // Update visual selection
+        document.querySelectorAll('.time-slot').forEach(slot => {
+            slot.classList.remove('selected');
+        });
+        event.target.closest('.time-slot').classList.add('selected');
+        
+        // Set form values
+        document.getElementById('form-doctor').value = selectedDoctor;
+        document.getElementById('form-date').value = selectedDate;
+        document.getElementById('form-time-slot').value = timeSlotId;
+        
+        // Update summary
+        const dateObj = new Date(selectedDate);
+        document.getElementById('appointment-summary').textContent = 
+            `${dateObj.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' })} at ${timeDisplay}`;
+        
+        // Go to step 3
+        setTimeout(() => goToStep(3), 300);
+    }
+
+    function goToStep(step) {
+        // Hide all steps
+        document.getElementById('booking-step-1').classList.add('hidden');
+        document.getElementById('booking-step-2').classList.add('hidden');
+        document.getElementById('booking-step-3').classList.add('hidden');
+        
+        // Show selected step
+        document.getElementById(`booking-step-${step}`).classList.remove('hidden');
+        
+        // Update indicators
+        updateStepIndicators(step);
+    }
+
+    function updateStepIndicators(currentStep) {
+        for (let i = 1; i <= 3; i++) {
+            const indicator = document.getElementById(`step-${i}-indicator`);
+            const label = indicator.nextElementSibling;
+            
+            if (i <= currentStep) {
+                indicator.classList.remove('bg-gray-300', 'text-gray-600');
+                indicator.classList.add('bg-teal-600', 'text-white');
+                label.classList.remove('text-gray-500');
+                label.classList.add('text-teal-600');
+            } else {
+                indicator.classList.remove('bg-teal-600', 'text-white');
+                indicator.classList.add('bg-gray-300', 'text-gray-600');
+                label.classList.remove('text-teal-600');
+                label.classList.add('text-gray-500');
+            }
+        }
+    }
+
+    // Handle form submission success
+    document.body.addEventListener('htmx:afterSwap', function(evt) {
+        if (evt.detail.target.id === 'booking-result') {
+            // Hide the form and show success message
+            document.getElementById('appointment-form').style.display = 'none';
+        }
+    });
+</script>
+{% endblock %}

@@ -1,0 +1,56 @@
+{% load appointment_extras %}
+<div class="calendar-wrapper">
+    <!-- Month Navigation -->
+    <div class="flex items-center justify-between mb-4">
+        <h4 class="text-lg font-semibold text-gray-800">
+            {{ today|date:"F Y" }}
+        </h4>
+        <div class="flex space-x-2">
+            <span class="flex items-center text-sm text-gray-500">
+                <span class="w-3 h-3 rounded-full border-2 border-teal-500 mr-1"></span>
+                Available
+            </span>
+        </div>
+    </div>
+    
+    <!-- Days of Week Header -->
+    <div class="grid grid-cols-7 gap-1 mb-2">
+        {% for day in "SMTWTFS" %}
+        <div class="text-center text-xs font-medium text-gray-500 py-2">
+            {{ day }}
+        </div>
+        {% endfor %}
+    </div>
+    
+    <!-- Calendar Grid -->
+    <div class="grid grid-cols-7 gap-1">
+        {% for week in available_dates|chunk:7 %}
+            {% for date in week %}
+                {% if date %}
+                    {% if date in available_dates_list %}
+                    <button type="button"
+                            class="calendar-day available w-full aspect-square rounded-lg flex items-center justify-center text-sm font-medium cursor-pointer"
+                            onclick="selectDate('{{ date|date:'Y-m-d' }}')"
+                            data-date="{{ date|date:'Y-m-d' }}">
+                        {{ date.day }}
+                    </button>
+                    {% else %}
+                    <div class="calendar-day disabled w-full aspect-square rounded-lg flex items-center justify-center text-sm text-gray-400 bg-gray-100 cursor-not-allowed">
+                        {{ date.day }}
+                    </div>
+                    {% endif %}
+                {% else %}
+                <div class="w-full aspect-square"></div>
+                {% endif %}
+            {% endfor %}
+        {% endfor %}
+    </div>
+    
+    <!-- Quick Date Info -->
+    <div class="mt-4 p-3 bg-teal-50 rounded-lg">
+        <p class="text-sm text-teal-700">
+            <i class="fas fa-info-circle mr-2"></i>
+            Select a highlighted date to view available time slots.
+        </p>
+    </div>
+</div>

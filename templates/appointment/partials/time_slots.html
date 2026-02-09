@@ -1,0 +1,33 @@
+<div class="time-slots-wrapper">
+    {% if time_slots %}
+        <div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 gap-3">
+            {% for slot in time_slots %}
+            <button type="button"
+                    class="time-slot border-2 border-teal-200 rounded-lg py-3 px-2 text-center hover:border-teal-500 focus:outline-none"
+                    onclick="selectTimeSlot({{ slot.id }}, '{{ slot.start_time|time:'h:i A' }}')"
+                    data-slot-id="{{ slot.id }}">
+                <span class="block text-sm font-semibold text-gray-800">{{ slot.start_time|time:"h:i A" }}</span>
+            </button>
+            {% endfor %}
+        </div>
+        
+        {% if time_slots.count < 3 %}
+        <div class="mt-4 p-3 bg-yellow-50 rounded-lg">
+            <p class="text-sm text-yellow-700">
+                <i class="fas fa-exclamation-triangle mr-2"></i>
+                Limited availability for this date. Book soon!
+            </p>
+        </div>
+        {% endif %}
+    {% else %}
+        <div class="text-center py-8">
+            <div class="w-16 h-16 bg-gray-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <i class="fas fa-calendar-times text-gray-400 text-2xl"></i>
+            </div>
+            <p class="text-gray-600 mb-2">No available time slots for this date.</p>
+            <button onclick="goToStep(1)" class="text-teal-600 hover:text-teal-700 font-medium">
+                <i class="fas fa-arrow-left mr-1"></i> Select another date
+            </button>
+        </div>
+    {% endif %}
+</div>

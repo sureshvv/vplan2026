@@ -1,0 +1,54 @@
+[
+  {
+    "model": "appointment.doctor",
+    "pk": 1,
+    "fields": {
+      "name": "Sarah Mitchell",
+      "specialty": "Family Medicine",
+      "email": "sarah.mitchell@example.com",
+      "phone": "(555) 123-4567",
+      "bio": "Dr. Sarah Mitchell is a board-certified family medicine physician with over 15 years of experience providing comprehensive healthcare to patients of all ages. She completed her medical degree at Johns Hopkins University and her residency at Mayo Clinic.",
+      "is_active": true,
+      "created_at": "2024-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "appointment.doctor",
+    "pk": 2,
+    "fields": {
+      "name": "James Wilson",
+      "specialty": "Cardiology",
+      "email": "james.wilson@example.com",
+      "phone": "(555) 234-5678",
+      "bio": "Dr. James Wilson is a board-certified cardiologist specializing in preventive cardiology and heart disease management. With 12 years of experience, he focuses on helping patients maintain heart health through lifestyle modifications and evidence-based treatments.",
+      "is_active": true,
+      "created_at": "2024-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "appointment.doctor",
+    "pk": 3,
+    "fields": {
+      "name": "Emily Chen",
+      "specialty": "Pediatrics",
+      "email": "emily.chen@example.com",
+      "phone": "(555) 345-6789",
+      "bio": "Dr. Emily Chen is a compassionate pediatrician dedicated to providing exceptional care for children from infancy through adolescence. She specializes in developmental pediatrics and preventive care for children.",
+      "is_active": true,
+      "created_at": "2024-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "appointment.doctor",
+    "pk": 4,
+    "fields": {
+      "name": "Robert Taylor",
+      "specialty": "Orthopedics",
+      "email": "robert.taylor@example.com",
+      "phone": "(555) 456-7890",
+      "bio": "Dr. Robert Taylor is an orthopedic surgeon specializing in sports medicine and joint replacement. He has helped thousands of patients recover from injuries and return to their active lifestyles.",
+      "is_active": false,
+      "created_at": "2024-01-01T00:00:00Z"
+    }
+  }
+]
